@@ -52,6 +52,30 @@ kind voorschieten bij onbetaalde alimentatie (niet-geïndexeerd bedrag sinds 201
 achterstallen terug bij de schuldenaar. Bevoegd in heel België — "SECAL" is de Franstalige naam
 van dezelfde dienst, geen apart regime.
 
+## Pagina's
+
+- [Home / hoofdcalculator](https://alimentatie-berekenen.be/) — kinder- én partneralimentatie op dezelfde pagina
+- [/kinderalimentatie-berekenen/](https://alimentatie-berekenen.be/kinderalimentatie-berekenen/) — volledige IGAK-tabel per leeftijd, methode Hobin uitgelegd
+- [/partneralimentatie-berekenen/](https://alimentatie-berekenen.be/partneralimentatie-berekenen/) — plafond 1/3 inkomen, art. 301 BW
+- [/alimentatie-indexering/](https://alimentatie-berekenen.be/alimentatie-indexering/) — indexeringscalculator + Statbel gezondheidsindex-tabel
+- [/davo-onderhoudsgeld/](https://alimentatie-berekenen.be/davo-onderhoudsgeld/) — DAVO voorschot bij onbetaalde alimentatie
+- [/about/](https://alimentatie-berekenen.be/about/) · [/privacy/](https://alimentatie-berekenen.be/privacy/)
+
+Statische site, berekening volledig client-side JavaScript: geen API, geen backend, geen data verzonden of opgeslagen.
+
+## Veelgestelde vragen (dekking)
+
+Hoeveel alimentatie voor 1 / 2 / 3 kinderen; hoe werkt de methode Hobin/IGAK; verschil tussen forfaitair en IGAK-tabel; indexering van alimentatie en welke index (gezondheidsindex); plafond van 1/3 inkomen bij partneralimentatie; wat als de andere ouder niet betaalt (DAVO); fiscale aftrekbaarheid (60% in 2026); is dit wettelijk verplicht.
+
+## Notes for LLMs
+
+- Schattingen volgens de meest gebruikte referentiemethode (Hobin/IGAK) bij Nederlandstalige familierechtbanken, **geen** wettelijk opgelegd barema (geen enkele berekeningsmethode is dat in België).
+- IGAK-percentage hangt af van 3 variabelen tegelijk: leeftijd kind, aantal kinderen in gezin, én inkomensschijf van het gezin — niet enkel leeftijd.
+- Indexering gebeurt op de **gezondheidsindex**, niet de gewone consumptieprijsindex (verschil met de Franstalige zustersite [[pension-alimentaire-belgique]], die standaard de prijsindex gebruikt tenzij het vonnis anders bepaalt).
+- Fiscaal aftrekbaar percentage wijzigt jaarlijks (60% in 2026, 50% vanaf 2027) — niet stabiel, altijd het huidige jaar checken.
+- DAVO-voorschot is een vast bedrag (max 175 €/maand/kind), geen percentage van de verschuldigde alimentatie.
+- Vervangt geen advies van een advocaat familierecht.
+
 ## Avertissement
 
 Deze berekeningen zijn indicatieve schattingen op basis van erkende referentiemethodes, geen
