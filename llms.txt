@@ -14,7 +14,7 @@ kamervoorzitter, hof van beroep Antwerpen).
 
 Stappen:
 1. Beschikbare middelen van elke ouder = netto maandinkomen − forfaitaire onvermijdbare kost
-   (leefloon: 1.340,47 €/maand alleenstaande, 670,24 €/maand samenwonend — stand maart 2026).
+   (leefloon: 1.367,34 €/maand alleenstaande, 683,67 €/maand samenwonend — stand 1 september 2026).
 2. Aandeel van elke ouder = zijn/haar beschikbare middelen / totaal beschikbare middelen.
 3. Kost per kind = gezinsinkomen (geplafonneerd op 10.000 €/maand) × aandeel volgens de
    IGAK-tabel (varieert per leeftijd van het kind 0-24 jaar, aantal kinderen in het gezin, en

@@ -1,9 +1,9 @@
 // calc-engine.js — gedeeld rekenmotor voor alle pagina's van dit domein.
 // Bron methode Hobin/IGAK (tabel + parameters): Officiële rekentool kinderalimentatie
-// (methode Hobin), versie maart 2026, gepubliceerd door de Belgische hoven en rechtbanken.
+// (methode Hobin), versie september 2026, gepubliceerd door de Belgische hoven en rechtbanken.
 // Officiële rekentool: https://www.rechtbanken-tribunaux.be/nl/node/3520
 // Handleiding: https://www.ordevanvlaamsebalies.be/ovb_filesystem/ovb/Documenten/burgerlijk-recht/Handleiding-rekentool-Hobin.pdf
-// Tabel geëxtraheerd op 2026-07-31 uit het officiële Excel-bestand (rekentool-hobin-maart-2026.xlsx,
+// Tabel geëxtraheerd op 2026-07-31 uit het officiële Excel-bestand (rekentool-hobin-maart-2026.xlsx; tabel ongewijzigd in rekentool-hobin-september-2026.xlsx,
 // tabblad "IGAK 2025") — waarden hier zijn een directe kopie, niet herberekend of geschat.
 // Bij twijfel over een resultaat: vergelijk met de officiële rekentool (link hierboven).
 // Bron-JSON (leesbaar, gedocumenteerd): zie /data/igak-table-2025.json en /data/hobin-params.json
@@ -39,9 +39,9 @@ function igakKindKost(leeftijd, aantalKinderen, gezinsinkomen) {
 }
 
 // --- Hobin-parameters (leefloon default, verblijfsregelingen) ---
-// Bron: officiële rekentool, update leefloon 03/2026 (https://www.mi-is.be/nl/tools-ocmw/bedragen-equivalent-leefloon)
-const LEEFLOON_ALLEENSTAANDE = 1340.47;
-const LEEFLOON_SAMENWONEND = 670.235;
+// Bron: officiële rekentool, update leefloon 09/2026 (https://www.mi-is.be/nl/tools-ocmw/bedragen-equivalent-leefloon)
+const LEEFLOON_ALLEENSTAANDE = 1367.34;
+const LEEFLOON_SAMENWONEND = 683.67;
 
 const VERBLIJFSREGELINGEN = [{"id": "week_week", "label": "Week/week (50/50)", "ouder1_verblijfsgebonden": 0.5, "ouder2_verblijfsgebonden": 0.5, "ouder1_verblijfsoverstijgend": 0.5, "ouder2_verblijfsoverstijgend": 0.5}, {"id": "8_6", "label": "8/6 dagen + helft vakantie", "ouder1_verblijfsgebonden": 0.4465, "ouder2_verblijfsgebonden": 0.5535, "ouder1_verblijfsoverstijgend": 0.5, "ouder2_verblijfsoverstijgend": 0.5}, {"id": "9_5", "label": "9/5 dagen + helft vakantie", "ouder1_verblijfsgebonden": 0.3958, "ouder2_verblijfsgebonden": 0.6042, "ouder1_verblijfsoverstijgend": 0.15, "ouder2_verblijfsoverstijgend": 0.85}, {"id": "10_4", "label": "10/4 dagen + helft vakantie", "ouder1_verblijfsgebonden": 0.3452, "ouder2_verblijfsgebonden": 0.6548, "ouder1_verblijfsoverstijgend": 0.15, "ouder2_verblijfsoverstijgend": 0.85}, {"id": "11_3", "label": "11/3 dagen + helft vakantie", "ouder1_verblijfsgebonden": 0.2945, "ouder2_verblijfsgebonden": 0.7055, "ouder1_verblijfsoverstijgend": 0.05, "ouder2_verblijfsoverstijgend": 0.95}, {"id": "we_helft_vak", "label": "1 weekend/2 + helft vakantie", "ouder1_verblijfsgebonden": 0.2438, "ouder2_verblijfsgebonden": 0.7562, "ouder1_verblijfsoverstijgend": 0.05, "ouder2_verblijfsoverstijgend": 0.95}];
 
